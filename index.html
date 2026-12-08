@@ -1,76 +1,66 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AYESHA BOUTIQUE - Faisalabad</title>
+<title>AYESHA BOUTIQUE - Faisalabad | Pakistani Boutique</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-body{background:#fff0f5;color:#2d0a1a;overflow-x:hidden}
-header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(255,255,255,.95);box-shadow:0 5px 20px rgba(0,0,0,.1)}
-.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:900;color:#c2185b}.logo span{color:#ff4081}.logo small{display:block;font-size:10px;letter-spacing:3px;color:#888;font-family:'Inter',sans-serif}
+body{background:#fff0f5;color:#2d0a1a}
+header{position:fixed;top:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:#fff;box-shadow:0 5px 20px rgba(0,0,0,.1)}
+.logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:900;color:#c2185b}.logo span{color:#ff4081}.logo small{display:block;font-size:10px;letter-spacing:3px;color:#888}
 .wa{background:#25D366;color:#fff;padding:11px 20px;border-radius:30px;text-decoration:none;font-weight:800;animation:pulse 1.5s infinite}
 @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.08)}100%{transform:scale(1)}}
-.hero{min-height:95vh;background:linear-gradient(rgba(194,24,91,.75),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1200');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 6% 60px;animation:zoomBg 8s ease-in-out infinite alternate}
-@keyframes zoomBg{from{background-size:100%}to{background-size:115%}}
-.hero h1{font-family:'Playfair Display',serif;font-size:60px;color:#fff;line-height:1.05;animation:slideDown 1s ease}
-@keyframes slideDown{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:translateY(0)}}
-.hero h1 span{color:#ffeb3b}
-.hero p{color:#fff;margin:20px 0;max-width:650px;font-size:18px;line-height:1.6}
-.marquee{background:#c2185b;color:#fff;padding:12px;overflow:hidden;white-space:nowrap;font-weight:800}
-.marquee span{display:inline-block;animation:marquee 18s linear infinite}
+.hero{min-height:95vh;background:linear-gradient(rgba(194,24,91,.7),rgba(0,0,0,.65)),url('https://www.nameerabyfarooq.com/cdn/shop/files/RedPakistaniBridalOutfitinLehengaCholiStyle_900x.jpg?v=1734706680');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 6% 60px}
+.hero h1{font-family:'Playfair Display',serif;font-size:60px;color:#fff;line-height:1.05}.hero h1 span{color:#ffeb3b}
+.hero p{color:#fff;margin:20px 0;max-width:650px;font-size:18px}
+.marquee{background:#c2185b;color:#fff;padding:12px;overflow:hidden;white-space:nowrap;font-weight:800}.marquee span{display:inline-block;animation:marquee 18s linear infinite}
 @keyframes marquee{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
-.btn1{background:#ffeb3b;color:#000;padding:16px 32px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;animation:float 2s ease-in-out infinite}
+.btn1{background:#ffeb3b;color:#000;padding:16px 32px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block}
 .btn2{border:2px solid #fff;color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-section{padding:60px 5%}
-h2{font-family:'Playfair Display',serif;font-size:38px;text-align:center}.pink{color:#c2185b}
+section{padding:60px 5%}h2{font-family:'Playfair Display',serif;font-size:38px;text-align:center}.pink{color:#c2185b}
 .cat{margin:40px 0 10px;font-family:'Playfair Display',serif;font-size:28px;border-left:6px solid #ff4081;padding-left:15px;color:#c2185b}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin-top:20px}
-.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(194,24,91,.15);transition:.4s}
-.card:hover{transform:translateY(-12px) scale(1.02);box-shadow:0 20px 40px rgba(194,24,91,.3)}
-.card img{width:100%;height:340px;object-fit:cover;transition:.5s}.card:hover img{transform:scale(1.1)}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(194,24,91,.15)}
+.card:hover{transform:translateY(-10px)}.card img{width:100%;height:380px;object-fit:cover}
 .info{padding:18px}.badge{background:#ff4081;color:#fff;font-size:11px;font-weight:800;padding:6px 12px;border-radius:20px}
 .info h3{margin:12px 0 5px;font-size:19px}.info p{color:#777;font-size:13px}.price{font-size:22px;font-weight:800;color:#c2185b;margin:12px 0}
 .order{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:12px;text-decoration:none;font-weight:800}.call{display:block;text-align:center;border:1px solid #ddd;color:#333;padding:11px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:8px}
-.offer{background:linear-gradient(45deg,#c2185b,#ff4081,#ffeb3b);background-size:200% 200%;animation:grad 3s ease infinite;color:#fff;border-radius:25px;padding:40px;text-align:center}
-@keyframes grad{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.offer{background:linear-gradient(45deg,#c2185b,#ff4081);color:#fff;border-radius:25px;padding:40px;text-align:center}
 .contact{background:#2d0a1a;color:#fff;border-radius:25px;padding:40px;text-align:center}
 footer{padding:25px;text-align:center;color:#888}
 @media(max-width:700px){.hero h1{font-size:40px}}
 </style>
 </head>
 <body>
-<header><div class="logo">AYESHA <span>BOUTIQUE</span><small>FAISALABAD • DESIGNER DRESSES</small></div><a class="wa" href="https://wa.me/923019485263" target="_blank">WhatsApp</a></header>
+<header><div class="logo">AYESHA <span>BOUTIQUE</span><small>FAISALABAD • PAKISTANI BOUTIQUE</small></div><a class="wa" href="https://wa.me/923019485263" target="_blank">WhatsApp</a></header>
 <div class="hero">
-<p style="letter-spacing:3px;font-weight:800;color:#ffeb3b">✦ AYESHA BOUTIQUE • FAISALABAD ✦</p>
-<h1>Ab Har Larki<br><span>Lagegi Pari</span><br>Jaise Dulhan</h1>
-<p>Designer Suits, Bridal Lehenga, Sharara, Maxi - Sab Kuch Ek Hi Jagah. Silai Bhi, Design Bhi, Sab Ready.</p>
-<br><div><a class="btn1" href="#dresses">Dresses Dekhein →</a><a class="btn2" href="https://wa.me/923019485263">Call 0301-9485263</a></div>
+<p style="letter-spacing:3px;font-weight:800;color:#ffeb3b">✦ AYESHA BOUTIQUE • PAKISTANI BOUTIQUE • FAISALABAD ✦</p>
+<h1>Pakistani Dulhan<br><span>Pakistani Design</span><br>Pakistani Boutique</h1>
+<p>Red Bridal Lehenga, Sharara, Gharara, Lawn 3 Piece - Sab Pakistani Style Me, Faisalabad Me.</p>
+<br><div><a class="btn1" href="#dresses">Pakistani Dresses Dekhein →</a><a class="btn2" href="https://wa.me/923019485263">Call 0301-9485263</a></div>
 </div>
-<div class="marquee"><span>✦ BRIDAL LEHENGA 20% OFF ✦ FREE DUPATTA SETTING ✦ CASH ON DELIVERY ALL PAKISTAN ✦ AYESHA BOUTIQUE FAISALABAD ✦ 0301-9485263 ✦</span></div>
+<div class="marquee"><span>✦ PAKISTANI BRIDAL LEHENGA 20% OFF ✦ PAKISTANI LAWN NEW STOCK ✦ CASH ON DELIVERY ALL PAKISTAN ✦ AYESHA BOUTIQUE FAISALABAD ✦ 0301-9485263 ✦</span></div>
 <section id="dresses">
-<h2>Hamari <span class="pink">Latest Collection</span></h2>
-<p style="text-align:center;color:#777;margin-top:10px">Har dress pe haath ka kaam, har dress pe pyar ka kaam.</p>
-<h3 class="cat">👰 Bridal Collection - Dulhan Wale Jore</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800"><div class="info"><span class="badge">BRIDAL • BEST SELLER</span><h3>Red Bridal Lehenga - Full Heavy</h3><p>Kora Dabka • Hand Work • Dupatta + Pouch Free</p><div class="price">Rs. 1,85,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Red Bridal Lehenga lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800"><div class="info"><span class="badge">BRIDAL</span><h3>Pink Bridal Sharara - Luxury</h3><p>Resham Work • 3 Piece • Bridal Dupatta</p><div class="price">Rs. 1,45,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Pink Sharara lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800"><div class="info"><span class="badge">BRIDAL • NEW</span><h3>Golden Bridal Maxi - Royal</h3><p>Zari Work • Can Can • Full Flare</p><div class="price">Rs. 2,10,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Golden Maxi leni hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<h2>Hamari <span class="pink">Pakistani Collection</span></h2>
+<p style="text-align:center;color:#777;margin-top:10px">Sab Pakistani Design - Kora Dabka, Zari, Resham Work.</p>
+<h3 class="cat">👰 Pakistani Bridal - Dulhan Wale Jore</h3><div class="grid">
+<div class="card"><img src="https://www.nameerabyfarooq.com/cdn/shop/files/RedPakistaniBridalOutfitinLehengaCholiStyle_900x.jpg?v=1734706680"><div class="info"><span class="badge">PAKISTANI BRIDAL • BEST SELLER</span><h3>Pakistani Red Bridal Lehenga - Dulhan</h3><p>Kora Dabka • Hand Work • Dupatta + Potli Free</p><div class="price">Rs. 1,85,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Pakistani Red Bridal Lehenga lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://i.pinimg.com/originals/cc/45/af/cc45af42cf5bddef1c9268cbd9af59e5.jpg"><div class="info"><span class="badge">PAKISTANI BRIDAL</span><h3>Pakistani Red Lehenga - Baraat Special</h3><p>Gold Work • Full Flare • Pakistani Dulhan Look</p><div class="price">Rs. 1,95,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Baraat Lehenga lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://i.pinimg.com/originals/5a/57/a5/5a57a5b8c1bd1c7faaeaefc6c2532962.jpg"><div class="info"><span class="badge">PAKISTANI SHARARA</span><h3>Pakistani Ivory Sharara - Nikkah</h3><p>Ivory + Red Dupatta • Zardozi • Nikkah Special</p><div class="price">Rs. 1,45,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Nikkah Sharara lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
-<h3 class="cat">👗 Party Wear - Mehndi / Shadi / Party</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800"><div class="info"><span class="badge">PARTY WEAR</span><h3>Mehndi Green Lehenga</h3><p>Mehndi Night Special • Mirror Work</p><div class="price">Rs. 65,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Mehndi Lehenga lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=800"><div class="info"><span class="badge">PARTY WEAR</span><h3>Peach Party Frock - 3 Piece</h3><p>Thread Work • Soft Net • Ready</p><div class="price">Rs. 28,500</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Peach Frock leni hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800"><div class="info"><span class="badge">PARTY WEAR</span><h3>Black Velvet Maxi - Premium</h3><p>Velvet • Stone Work • Winter Special</p><div class="price">Rs. 42,000</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Black Maxi leni hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<h3 class="cat">🌸 Pakistani Lawn / Daily Wear - Rozana Ke Suits</h3><div class="grid">
+<div class="card"><img src="https://us.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dw911ad590/images/hi-res/t-a11-26-105fi1_multi_2.jpg?sw=400&sh=600"><div class="info"><span class="badge">PAKISTANI LAWN</span><h3>Pakistani Lawn 3 Piece - Sky Blue</h3><p>Premium Lawn • Dupatta • Pakistani Print</p><div class="price">Rs. 4,500</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Lawn Suit lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/-/Sites-khaadi-master-catalog/default/dwe300e9af/images/hi-res/t-a11-26-116fg1_multi_1.jpg?sw=400&sh=600"><div class="info"><span class="badge">PAKISTANI LAWN</span><h3>Pakistani 3 Piece - Blue Embroidery</h3><p>Embroidery • Ready Stitch • Dupatta</p><div class="price">Rs. 7,800</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Blue 3 Piece lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<div class="card"><img src="https://begumshop.com/cdn/shop/files/IMG_0439.jpg?v=1777091715&width=1400"><div class="info"><span class="badge">PAKISTANI BOUTIQUE</span><h3>Pakistani Embroidered Suit - Boutique</h3><p>Hand Embroidery • Boutique Design • Faisalabad</p><div class="price">Rs. 9,500</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Boutique Suit lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
-<h3 class="cat">🌸 Daily Wear - Rozana Ke Suits</h3><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800"><div class="info"><span class="badge">DAILY WEAR</span><h3>Lawn 3 Piece - Summer</h3><p>Premium Lawn • Digital Print • Dupatta</p><div class="price">Rs. 4,500</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Lawn Suit lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800"><div class="info"><span class="badge">DAILY WEAR</span><h3>Chiffon 2 Piece - Fancy</h3><p>Chiffon • Embroidery • Ready Stitch</p><div class="price">Rs. 7,800</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Chiffon Suit lena hai" target="_blank">WhatsApp Par Order Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800"><div class="info"><span class="badge">SILAI SERVICE</span><h3>Apna Kapra - Silai Karwain</h3><p>Apna Design Bhejein • 3 Din Me Silai • Perfect Fitting</p><div class="price">Rs. 2,500 se Silai</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Silai karwani hai, design bhej rahi hoon" target="_blank">Design WhatsApp Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
+<h3 class="cat">✂️ Silai Service - Apna Design</h3><div class="grid">
+<div class="card"><img src="https://andaazboutique.pk/cdn/shop/files/7b51cbfb-b030-4f1a-beab-4eb1354c1caa.jpg?v=1778663638&width=1946"><div class="info"><span class="badge">SILAI • PAKISTANI</span><h3>Apna Kapra - Pakistani Silai</h3><p>Apna Design Bhejein • 3 Din Me Silai • Perfect Fitting</p><div class="price">Rs. 2,500 se Silai</div><a class="order" href="https://wa.me/923019485263?text=Mujhe Silai karwani hai" target="_blank">Design WhatsApp Karein</a><a class="call" href="tel:03019485263">📞 Call 0301-9485263</a></div></div>
 </div>
 </section>
-<section><div class="offer"><h2 style="color:#fff">🎁 Aaj Ki Offer - 20% OFF</h2><p style="margin:14px 0">Bridal Lehenga pe 20% OFF + Free Dupatta Setting + Free Delivery Faisalabad me!</p><a href="https://wa.me/923019485263?text=Mujhe Offer wali deal chahiye" target="_blank" style="background:#fff;color:#c2185b;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block">Offer Hasil Karein</a></div></section>
-<section><div class="contact"><h2>Visit <span style="color:#ff4081">Ayesha Boutique</span></h2><p style="color:#ddd;margin:14px 0">📍 Faisalabad | Rozana 11 AM - 10 PM</p><h3 style="font-size:30px">📞 0301-9485263</h3><br><a class="wa" style="display:inline-block;padding:16px 32px;font-size:18px" href="https://wa.me/923019485263?text=Assalam-o-Alaikum, Mujhe Ayesha Boutique se Dress Lena Hai" target="_blank">WhatsApp Par Baat Karein</a></div></section>
-<footer>© 2026 AYESHA BOUTIQUE - Faisalabad | 0301-9485263</footer>
+<section><div class="offer"><h2 style="color:#fff">🎁 Aaj Ki Offer - 20% OFF</h2><p style="margin:14px 0">Pakistani Bridal Lehenga pe 20% OFF + Free Dupatta Setting!</p><a href="https://wa.me/923019485263?text=Mujhe Offer wali deal chahiye" target="_blank" style="background:#fff;color:#c2185b;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block">Offer Hasil Karein</a></div></section>
+<section><div class="contact"><h2>Visit <span style="color:#ff4081">Ayesha Boutique</span></h2><p style="color:#ddd;margin:14px 0">📍 Faisalabad • Pakistani Boutique | Rozana 11 AM - 10 PM</p><h3 style="font-size:30px">📞 0301-9485263</h3><br><a class="wa" style="display:inline-block;padding:16px 32px;font-size:18px" href="https://wa.me/923019485263?text=Assalam-o-Alaikum, Mujhe Ayesha Boutique se Pakistani Dress Lena Hai" target="_blank">WhatsApp Par Baat Karein</a></div></section>
+<footer>© 2026 AYESHA BOUTIQUE - Pakistani Boutique - Faisalabad | 0301-9485263</footer>
 </body>
 </html>
